@@ -1,8 +1,8 @@
 # Bradley MacChesney
 
-**DataAnnotation.tech · Model evaluation · Prompt design · AI-assisted development**
+**DataAnnotation · Model evaluation · Prompt design · AI-assisted development**
 
-I work with DataAnnotation.tech on AI model evaluation, focusing on improving the quality of AI responses through human feedback and thoughtful prompting. I'm interested in where artificial intelligence is going and how it can be applied to build useful, everyday tools.
+I work with DataAnnotation on AI model evaluation, focusing on improving the quality of AI responses through human feedback and thoughtful prompting. I'm interested in where artificial intelligence is going and how it can be applied to build useful, everyday tools.
 
 ## What I'm working on
 
