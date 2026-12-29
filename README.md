@@ -1,16 +1,25 @@
-## Hi there 👋
+# Bradley MacChesney
 
-<!--
-**bradleymacchesney/bradleymacchesney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI data annotation · Model evaluation · Prompt design · AI-assisted development**
 
-Here are some ideas to get you started:
+I work in AI data annotation and evaluation, with a focus on improving the quality of AI responses through human feedback and thoughtful prompting. I'm interested in where artificial intelligence is going and how it can be applied to build useful, everyday tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- Evaluating AI outputs and exploring ways to improve response quality.
+- Experimenting with prompt design, agent workflows and AI-assisted software development.
+- Building personal projects through rapid prototyping and iterative improvement.
+
+## Featured project
+
+### [ARETE](https://github.com/bradleymacchesney/arete-health-dashboard)
+
+A personal health and training analytics dashboard built around wearable-style metrics, daily check-ins, recovery scores and habit correlations.
+
+The public portfolio version runs with synthetic data and includes a React interface, interactive charts, a correlation explorer and regression tests.
+
+**Stack:** React · JavaScript · Vite · CSS
+
+---
+
+Interested in practical applications of AI, better human-AI collaboration, and turning ideas into working projects.
